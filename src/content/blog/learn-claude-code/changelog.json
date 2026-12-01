@@ -1,5 +1,34 @@
 [
 	{
+		"version": 5,
+		"date": "2026-12-01T18:15:36.109Z",
+		"concepts": 70,
+		"groups": 12,
+		"added": [
+			{
+				"id": "plugins/mods/overview",
+				"title": "Mods",
+				"stage": 3
+			},
+			{
+				"id": "claude-ship",
+				"title": "Claude Ship, /ship",
+				"stage": 4
+			}
+		],
+		"updated": [
+			{
+				"id": "slack",
+				"title": "Slack, Claude Tag",
+				"fromRev": 1,
+				"toRev": 2,
+				"reason": "The slack page now says the earlier Claude Code in Slack has been replaced, and points you to Claude Tag for working with Claude in Slack channels."
+			}
+		],
+		"merged": [],
+		"retired": []
+	},
+	{
 		"version": 4,
 		"date": "2026-09-27T06:47:14.770Z",
 		"concepts": 68,

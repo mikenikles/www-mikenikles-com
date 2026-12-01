@@ -1,6 +1,6 @@
 {
-	"version": 4,
-	"generatedAt": "2026-09-27T06:47:14.770Z",
+	"version": 5,
+	"generatedAt": "2026-12-01T18:15:36.109Z",
 	"stages": [
 		{
 			"n": 1,
@@ -74,10 +74,17 @@
 				"skills",
 				"hooks-guide",
 				"mcp-quickstart",
+				"artifacts"
+			]
+		},
+		{
+			"id": "plugins",
+			"title": "Plugins",
+			"concepts": [
 				"plugins/overview",
 				"plugins/code-intelligence",
 				"plugins/create",
-				"artifacts"
+				"plugins/mods/overview"
 			]
 		},
 		{
@@ -115,7 +122,8 @@
 				"permissions",
 				"sandboxing",
 				"settings",
-				"security"
+				"security",
+				"claude-security"
 			]
 		},
 		{
@@ -125,7 +133,7 @@
 				"headless",
 				"github-actions",
 				"code-review",
-				"claude-security",
+				"claude-ship",
 				"routines",
 				"scheduled-tasks",
 				"channels",
@@ -465,11 +473,11 @@
 				"slack",
 				"claude-tag"
 			],
-			"summary": "Mention Claude in Slack to delegate coding tasks that run as cloud sessions. Team and Enterprise workspaces are moving to Claude Tag.",
+			"summary": "The earlier Claude Code in Slack has been replaced. Use Claude Tag to bring Claude into your team's Slack channels.",
 			"related": [
 				"web-quickstart"
 			],
-			"rev": 1,
+			"rev": 2,
 			"addedIn": 2
 		},
 		{
@@ -656,6 +664,22 @@
 			"addedIn": 4
 		},
 		{
+			"id": "plugins/mods/overview",
+			"title": "Mods",
+			"stage": 3,
+			"docs": [
+				"plugins/mods/overview",
+				"plugins/mods/create"
+			],
+			"summary": "Mods add panes, commands, and tool call rules to Claude Code. Have Claude write one from a description, then reload and validate it.",
+			"related": [
+				"plugins/create",
+				"hooks-guide"
+			],
+			"rev": 1,
+			"addedIn": 5
+		},
+		{
 			"id": "worktrees",
 			"title": "Git worktrees",
 			"stage": 4,
@@ -775,13 +799,13 @@
 		},
 		{
 			"id": "routines",
-			"title": "Routines",
+			"title": "Cloud scheduled tasks",
 			"stage": 4,
 			"docs": [
 				"routines",
 				"desktop-scheduled-tasks"
 			],
-			"summary": "Automations on a schedule, API call, or GitHub event. Cloud routines run while your machine is off.",
+			"summary": "Scheduled tasks, formerly routines, run on a schedule, an API call, or a GitHub event. Cloud tasks run while your machine is off.",
 			"related": [
 				"web-quickstart",
 				"cloud-environments",
@@ -850,6 +874,24 @@
 			],
 			"rev": 1,
 			"addedIn": 1
+		},
+		{
+			"id": "claude-ship",
+			"title": "Claude Ship, /ship",
+			"stage": 4,
+			"docs": [
+				"claude-ship",
+				"ship-command",
+				"pr-steward"
+			],
+			"summary": "GitHub PR agents: PR Steward fixes failing checks and review feedback, Claude Approvals enforces approval policy. /ship opens a PR and watches it.",
+			"related": [
+				"code-review",
+				"github-actions",
+				"web-quickstart"
+			],
+			"rev": 1,
+			"addedIn": 5
 		},
 		{
 			"id": "claude-security",
