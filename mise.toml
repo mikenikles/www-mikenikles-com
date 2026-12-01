@@ -1,0 +1,7 @@
+[tools]
+node = "26"
+python = "latest"
+
+[hooks]
+# Install dependencies on entering the project, unless the dev server is already running.
+enter = "lsof -i :5173 | grep -q LISTEN || npm install"
